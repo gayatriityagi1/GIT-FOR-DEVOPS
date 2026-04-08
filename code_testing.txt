@@ -1,0 +1,14 @@
+  clear
+  891  git add testing.py
+  892  git status
+  893  rm --cached testing.py
+  894  git status
+  895  rm --cached testing.py rm 'testing.py'
+  896  git rm --cached testing.py
+  897  clear
+  898  git status
+  899  git add .
+  900  git status
+ clear
+  git commit -m  "added testing file."
+   git status
